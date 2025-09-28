@@ -1,0 +1,2 @@
+D:/e-commerce/stock-management-app/android/app/.cxx/Debug/1p3z3yd4/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/e-commerce/stock-management-app/android/app/.cxx/Debug/1p3z3yd4/armeabi-v7a/CMakeFiles/rebuild_cache.dir
